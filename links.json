@@ -1,0 +1,132 @@
+{
+  "brand": "sirkular pintar.",
+  "tagline": "Tips hemat listrik, dapur rapi & hidup pintar ramah lingkungan — praktis dipraktikkan tiap hari.",
+  "contact_email": "sirkularpintar@gmail.com",
+  "channels": [
+    {
+      "id": "youtube",
+      "name": "YouTube Shorts",
+      "handle": "@sirkularpintar",
+      "desc": "Video singkat 30 detik, langsung ke inti masalah & solusi rumah tangga.",
+      "url": "https://www.youtube.com/@sirkularpintar"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "handle": "@sirkularpintar",
+      "desc": "Reels edukasi harian, tips cepat hemat listrik & dapur rapi.",
+      "url": "https://www.instagram.com/sirkularpintar"
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook Page",
+      "handle": "Sirkular Pintar",
+      "desc": "Arsip Reels lengkap & ringkasan checklist praktis siap dibagikan.",
+      "url": "https://www.facebook.com/258073904709174"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "handle": "@sirkularpintar",
+      "desc": "Klip singkat demo hands-only & perbandingan hemat biaya bulanan.",
+      "url": "https://www.tiktok.com/@sirkularpintar"
+    }
+  ],
+  "categories": [
+    { "id": "semua", "label": "Semua" },
+    { "id": "listrik", "label": "Hemat Listrik" },
+    { "id": "air", "label": "Hemat Air" },
+    { "id": "dapur", "label": "Dapur Rapi" }
+  ],
+  "recommendations": [
+    {
+      "id": "smart-plug-wattmeter",
+      "category": "listrik",
+      "category_label": "Hemat Listrik",
+      "name": "Smart Plug Wattmeter",
+      "benefit": "Cek angka konsumsi daya (watt) real-time per alat elektronik & matikan arus standby dari HP.",
+      "tip": "Mulai ukur dari TV/set-top box dan dispenser panas di malam hari.",
+      "affiliate_url": ""
+    },
+    {
+      "id": "stopkontak-saklar",
+      "category": "listrik",
+      "category_label": "Hemat Listrik",
+      "name": "Stopkontak Saklar Per Lubang",
+      "benefit": "Matikan charger atau perangkat standby cukup satu klik tanpa harus mencabut colokan berulang kali.",
+      "tip": "Pilih kabel tebal berstandar SNI dengan saklar indikator jelas.",
+      "affiliate_url": ""
+    },
+    {
+      "id": "timer-colokan",
+      "category": "listrik",
+      "category_label": "Hemat Listrik",
+      "name": "Timer Colokan Otomatis",
+      "benefit": "Jadwalkan dispenser atau lampu teras mati otomatis di jam tidur lalu menyala lagi pagi hari.",
+      "tip": "Model mekanis maupun digital sama-sama efektif untuk beban rutin.",
+      "affiliate_url": ""
+    },
+    {
+      "id": "lampu-sensor-gerak",
+      "category": "listrik",
+      "category_label": "Hemat Listrik",
+      "name": "Lampu Sensor Gerak LED",
+      "benefit": "Nyala otomatis hanya saat dilewati di koridor, tangga, atau kamar mandi — tidak ada lagi lupa mematikan lampu.",
+      "tip": "Cocok untuk sudut rumah yang hanya dipakai sebentar-sebentar.",
+      "affiliate_url": ""
+    },
+    {
+      "id": "aerator-keran",
+      "category": "air",
+      "category_label": "Hemat Air",
+      "name": "Aerator Keran Wastafel",
+      "benefit": "Mencampur udara ke aliran air sehingga semburan halus, tidak memercik, dan pemakaian air jauh lebih hemat.",
+      "tip": "Pastikan ukuran ulir keran wastafelmu sebelum membeli (umumnya 22–24 mm).",
+      "affiliate_url": ""
+    },
+    {
+      "id": "wadah-food-prep",
+      "category": "dapur",
+      "category_label": "Dapur Rapi",
+      "name": "Wadah Food-Prep Kedap Udara",
+      "benefit": "Jaga kelembapan sayur di kulkas tetap terkontrol agar segar lebih lama & kurangi sampah organik dapur.",
+      "tip": "Alasi dasar wadah dengan kain kering atau kertas penyerap tipis.",
+      "affiliate_url": ""
+    }
+  ],
+  "checklists": [
+    {
+      "id": "sp-001",
+      "code": "SP-001",
+      "title": "Cek 3 Alat Bocor Listrik Sebelum Tidur",
+      "subtitle": "Dari video #1 — langkah gratis dalam 2 menit",
+      "items": [
+        "Matikan saklar TV & set-top box (jangan biarkan lampu merah standby menyala).",
+        "Matikan atau cabut dispenser air panas sebelum tidur malam.",
+        "Lepas charger HP & laptop yang sudah selesai mengisi daya dari stopkontak."
+      ]
+    },
+    {
+      "id": "sp-002",
+      "code": "SP-002",
+      "title": "Tes 5 Detik Keran Wastafel Rumah",
+      "subtitle": "Dari video #2 — deteksi pemborosan air harian",
+      "items": [
+        "Buka keran penuh 5 detik: jika air memercik deras ke mana-mana, aliran terlalu boros.",
+        "Biasakan membuka keran cukup setengah putaran saat bilas tangan atau sabun.",
+        "Pastikan tidak ada tetesan air saat keran ditutup rapat & pertimbangkan kepala aerator."
+      ]
+    },
+    {
+      "id": "sp-003",
+      "code": "SP-003",
+      "title": "3 Langkah Sayur Kulkas Awet 2× Lebih Lama",
+      "subtitle": "Dari video #3 — anti food-waste belanja mingguan",
+      "items": [
+        "Tiriskan atau keringkan permukaan sayur terlebih dahulu sebelum disimpan.",
+        "Alasi wadah penyimpanan dengan kain bersih kering atau kertas penyerap.",
+        "Simpan di wadah tertutup rapat & beri label tanggal belanja bila perlu."
+      ]
+    }
+  ]
+}
